@@ -1,0 +1,14 @@
+# ignore .env file
+.env
+
+# ignore .venv directory
+.venv
+
+# ignore .ipynb_checkpoints directory
+.ipynb_checkpoints
+
+# ignore .pytest_cache directory
+.pytest_cache
+
+# ignore __pycache__ directory
+__pycache__
